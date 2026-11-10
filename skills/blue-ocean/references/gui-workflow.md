@@ -1,5 +1,7 @@
 # GUI design and real-operation verification
 
+Apply [token-efficient development](token-efficiency.md) to analysis, documentation and verification timing. The UI proposal/user-confirmation gate below remains in force. Later visual QC/runtime procedures apply when verification is requested or already required; a routine UI edit does not automatically launch a separate verification loop.
+
 ## UI proposal and user confirmation before implementation
 
 Apply this gate whenever the requested change affects UI appearance, layout, controls, text, states or interactions, including small corrections.

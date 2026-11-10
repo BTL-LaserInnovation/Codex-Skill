@@ -2,6 +2,8 @@
 
 Command and template paths are relative to the installed Blue Ocean skill root. Read only the sections relevant to the current task.
 
+Apply [token-efficient development](token-efficiency.md) to record timing: keep routine update-check outcomes and reuse findings in working context, then consolidate roadmap/task documentation at its trigger. Immediately persist actual permission/preference changes, installation provenance and recovery evidence when needed for correct operation; this does not require a separate PM task record for every edit.
+
 ## GitHub update check at startup
 
 At the start of each Blue Ocean invocation, before planning or assigning work, check whether a newer version of this skill is available on GitHub. Perform this check once per invocation; reloading an approved update must not restart the check loop.

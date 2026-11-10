@@ -1,13 +1,17 @@
 # Reuse, implementation and QC conventions
 
+Apply [token-efficient development](token-efficiency.md) first. Default to the affected class and actually used direct includes/callers. Verification steps below describe requested or already-required verification, not a per-edit build/Debug/QC requirement. Keep reuse findings in working context; persist affected symbol/architecture records at the documentation trigger.
+
 ## Project symbol guide
 
 For project analysis, implementation planning and source changes, actively use an installed `project-symbol-guide` under its [standing authorization](update-and-authority.md). Read that skill before choosing variables/functions. If absent or later restricted, use targeted source searches and record the limitation; installation is not implied.
 
-- Verify the existing index against current source, including uncommitted changes, and refresh affected classes/modules. A small change needs no full-project catalog.
+For an implementation lookup, apply this Blue Ocean mode explicitly: verify only the candidate symbols and affected source. The guide's full-inventory fingerprint comparison, all-members inventory and immediate catalog-write instructions apply to requested catalog maintenance or the final affected documentation update, not each code edit. Do not load the catalog-format reference for a read-only reuse lookup.
+
+- Use the existing index to locate relevant symbols and verify them against current source, including uncommitted changes. Do not refresh the full index for a local edit; defer persistent affected records to the documentation trigger unless catalog maintenance is itself requested.
 - Recommend compatible existing symbols with source locations, signatures, purpose and relevant state/access/lifetime/thread constraints. Record the selected reuse path and gaps alongside architecture/Mocha evidence.
 - If no symbol fits, report search scope, rejected candidates and unknowns. Before declaring/defining a new project function, follow the symbol guide's separate permission rule; reuse approval covering the identified function. Skill-use authorization alone is insufficient. Apply its variable rules to necessary new values.
-- After authorized changes and validation, refresh affected symbol records and relationships. Distinguish source freshness from validation and report partial coverage.
+- At the documentation trigger, refresh affected symbol records and relationships from the final source. Distinguish source freshness from validation and report partial coverage.
 
 ## Mocha library reference for MFC and C++
 
@@ -55,6 +59,8 @@ Record solution-to-project mapping; avoid duplicating shared code. Use establish
 - Check naming in affected declarations without mass-renaming untouched legacy code. Document technical exceptions for generated code, public/ABI-bound names, external callbacks, fixed project conventions and narrowly scoped mathematical notation.
 
 ## Sample-first logic and Debug integration
+
+Ordinary changes use the user Debug feedback loop in [the default workflow](token-efficiency.md#correct-from-user-debug-results). The following agent-side sample, build and runtime procedure applies only to requested verification or an existing mandatory integration contract.
 
 Use project-native C++/C# build/test commands. A new build system or dependency requires user authorization.
 

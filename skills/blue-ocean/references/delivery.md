@@ -1,5 +1,7 @@
 # Development delivery
 
+Apply [token-efficient development](token-efficiency.md) first. Routine work uses one responsible agent and a brief result; formal brainstorming, work orders, repeated roadmap updates and independent QC are not automatic prerequisites. Use the role/handoff detail below when the scope needs it; verification steps apply to requested or already-required verification. Consolidate persistent delivery records at the documentation trigger and preserve existing explicit acceptance contracts.
+
 ## Roles and ownership
 
 Establish these roles for substantial work:

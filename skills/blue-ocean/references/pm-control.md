@@ -1,6 +1,6 @@
 # PM work control, forecasts and reporting
 
-Read before assigning work or reporting progress, remaining effort, token use or completion time. Apply to PM work and every subagent, including specialist-issued typing orders. For a small task, keep the same facts in a brief task record; do not create agents or a ledger merely to fill a report.
+Read for explicitly requested detailed management/forecasts or necessary multi-agent work orders. Apply [token-efficient development](token-efficiency.md) first: ordinary edits need only brief progress/result messages, not the full report fields, estimates, task files or historical calibration below. Consolidate management documentation at the documentation trigger; keep only records required to operate already-active contracts during execution. Do not create agents or a ledger merely to fill a report.
 
 ## PM authority and work orders
 

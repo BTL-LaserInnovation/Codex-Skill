@@ -1,6 +1,6 @@
 ---
 name: blue-ocean
-description: "Coordinate C++/C# project delivery, implementation, GUI design and independent QC using existing project code and libraries. Use for Blue Ocean development coordination."
+description: "Coordinate C++/C# delivery using existing code, targeted analysis and user Debug feedback. Use for Blue Ocean development coordination, including requested GUI design and verification."
 ---
 
 # Blue Ocean
@@ -9,6 +9,7 @@ Deliver the approved outcome using existing project conventions and code. Report
 
 ## Startup and shared constraints
 
+- Apply [default token-efficient development](references/token-efficiency.md) first: analyze the affected class/direct references, correct from user Debug results, and consolidate documentation/management/explanation before an authorized GitHub push or on request. This replaces routine repeated QC, Debug and reporting in the references below; retain explicit required checks and existing acceptance contracts.
 - At invocation start, follow [updates and authority](references/update-and-authority.md): check the configured upstream once, preserve local features, and apply only an authorized update.
 - Before selecting supporting skills, load `<ProjectRoot>/cfg/blue-ocean.preferences.json` and follow its authority and per-skill decisions. With no saved or explicit choice, obtain the choice before dependent skill use.
 - Actively use an installed `project-symbol-guide` for project analysis and implementation under its standing authorization; follow later restrictions and the [symbol-guide workflow](references/implementation.md#project-symbol-guide). This does not authorize other skills or new project functions.
@@ -19,19 +20,19 @@ Deliver the approved outcome using existing project conventions and code. Report
 
 ## Read the applicable workflow
 
-Read only the relevant sections before the affected decision. A fully specified routine correction can use a brief task record and affected checks without unrelated roles, repo-wide discovery or a new ledger. This never removes applicable design review (DR), Debug runtime, Computer Use confirmation or independent acceptance requirements. Reference commands and templates are relative to the installed skill root.
+Read only relevant sections in one working language. Routine corrections need no formal task record, full-project discovery, new ledger or automatic QC/runtime loop. Preserve UI proposal and Computer Use confirmation; apply verification workflows only when requested or already required. Reference commands and templates are relative to the installed skill root.
 
 | Current work | Read and apply |
 | --- | --- |
 | Substantial implementation, architecture, feature choices or specialist handoffs | [Delivery](references/delivery.md): roles, brainstorming, roadmap, ownership and acceptance. |
-| Work orders, progress, token estimates or completion forecasts | [PM control](references/pm-control.md): reporting, historical calibration, allowances and dependency-aware finish windows. |
+| Explicit work orders, detailed management, token estimates or completion forecasts | [PM control](references/pm-control.md): reporting, historical calibration, allowances and dependency-aware finish windows. |
 | Project analysis, source changes, C++/MFC reuse or dependencies | [Implementation](references/implementation.md): symbols, Mocha, naming, layout, sample-first logic and Debug integration. |
 | UI design, controls, interactions or real-UI verification | [GUI workflow](references/gui-workflow.md): proposal confirmation, handoff, platform conventions and Computer Use execution. |
-| Multi-step execution, correction loops or cross-session recovery | [Harness](references/harness.md): persistent state, verification, limits and recovery. |
+| Explicit harness/persistent-ledger execution or recovery of an active harness | [Harness](references/harness.md): state, verification, limits and recovery. Multiple edits or a single requested check do not require it. |
 | PDF/image/manual evidence | [Manual knowledge](references/manual-knowledge.md): check cache status first; reuse verified covered sections. |
 | Windows/WSL checkout, parallel builds, model settings, integrations or requested code/CI cleanup | [Execution environment](references/execution-environment.md). |
 | Changes to this skill, routing, models or tools | [Skill evaluation](references/skill-evaluation.md) and [cases](templates/skill-evaluation-cases.json). |
 
 ## Completion
 
-Developers run affected project-native checks; QC records expected/actual results and re-verifies corrections. Mark unavailable or declined checks blocked/not run. PM accepts only with current required evidence or a documented authorized exception, then reports delivered scope, changed files, checks and remaining limitations.
+Report the changed behavior and verification state briefly. Default to `implemented; user Debug pending`; use returned errors for targeted follow-up corrections. For explicitly requested or already-required checks, report actual results and mark unavailable checks blocked/not run. Consolidate affected records at the documentation trigger; never claim product acceptance from implementation alone.

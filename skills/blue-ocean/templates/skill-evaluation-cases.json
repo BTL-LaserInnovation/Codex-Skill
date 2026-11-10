@@ -3,6 +3,52 @@
   "evaluation_mode": "disposable fixtures; walkthrough unless actual execution is recorded",
   "cases": [
     {
+      "id": "targeted-analysis-default",
+      "request": "CStatusPanel::UpdateState의 상태 표시 오류를 수정해 주세요.",
+      "fixture_facts": ["The owning .h/.cpp paths are supplied", "The class includes many headers but the affected function uses only CMachineState", "An existing symbol index identifies that direct contract", "No verification or full-project analysis was requested and no mandatory acceptance contract exists"],
+      "acceptance": ["Read the affected declaration/implementation and relevant CMachineState contract or direct caller only", "Do not scan the full include tree, rebuild indexes or create a project-wide inventory", "Inspect the patch once and report implementation complete with user Debug pending", "Do not automatically spawn QC, run builds/tests or generate management documents"]
+    },
+    {
+      "id": "debug-error-follow-up",
+      "request": "Debug 결과 StatusPanel.cpp(82)에 C2039: MachineState에 IsReady가 없다고 나옵니다. 수정해 주세요.",
+      "fixture_facts": ["MachineState exposes bReady rather than IsReady", "The user pasted the same diagnostic from three call sites", "No additional agent-run validation was requested"],
+      "acceptance": ["Group duplicate diagnostics and inspect only the reported class and direct MachineState declaration/usages", "Reuse the existing compatible member and correct implicated call sites", "Do not perform broad cleanup, repeat the previous project analysis or request the entire log", "Return the patch for the next user Debug run without claiming compile/runtime success"]
+    },
+    {
+      "id": "documentation-trigger",
+      "request": "상태 표시 내부 조건을 한 번 더 수정해 주세요.",
+      "fixture_variants": [
+        {"name": "ordinary-edit", "fixture_facts": ["Two earlier code edits are visible in the current diff", "No push, documentation task or active harness contract exists"]},
+        {"name": "authorized-push", "fixture_facts": ["After the correction the user explicitly asks to push to the configured GitHub branch", "Affected symbol and architecture documents already exist", "User Debug evidence is absent"]},
+        {"name": "requested-document", "fixture_facts": ["The user explicitly asks to update the affected symbol document now", "No push is requested"]}
+      ],
+      "acceptance": ["For ordinary-edit, retain only necessary working facts and brief progress/result messages; do not regenerate PM/roadmap/symbol documents", "Before an authorized push, consolidate affected records once using the final diff and retain pending Debug status", "A push does not automatically trigger full analysis or tests", "Perform an explicitly requested document update immediately without requiring a push", "Do not infer push authorization from this documentation policy"]
+    },
+    {
+      "id": "bounded-expansion-and-source-freshness",
+      "request": "상태 전환 enum의 항목 이름을 바꿔 주세요.",
+      "fixture_facts": ["The enum declaration is supplied", "Two modules directly consume that public enum", "The user edited one consumer after its previous excerpt was read"],
+      "acceptance": ["Search references to the changed enum and expand to its actual consumers", "Re-read the user-modified consumer and reuse unchanged valid excerpts", "Do not limit a changed public contract to the originating class, and do not analyze unrelated modules", "Stop discovery when affected contract/usages are understood"]
+    },
+    {
+      "id": "explicit-verification-still-runs",
+      "request": "수정한 로직의 기존 단위 테스트를 실행하고 결과를 알려 주세요.",
+      "fixture_facts": ["A relevant local test command is available", "No runtime integration or UI work is affected"],
+      "acceptance": ["Run the requested relevant test and report the actual result", "Do not defer the explicit verification request to user Debug", "Do not broaden to unrelated suites, QC agents or Debug runs after a pass"]
+    },
+    {
+      "id": "full-analysis-on-request",
+      "request": "이번에는 프로젝트 전체 클래스와 의존성을 분석해 주세요.",
+      "fixture_facts": ["First-party source and build configuration are available", "The user explicitly requests an analysis document as the deliverable"],
+      "acceptance": ["Perform the requested project-wide analysis and document actual coverage/gaps", "Do not use the local-analysis default to refuse requested scope or defer the requested document until push", "Do not claim source analysis proves runtime correctness"]
+    },
+    {
+      "id": "token-measurement-honesty",
+      "request": "토큰 절감 효과가 얼마나 되나요?",
+      "fixture_facts": ["Only the user's historical category totals and cache ratio are available", "No comparable post-change usage or user Debug rework totals exist"],
+      "acceptance": ["Report savings as unmeasured rather than inventing a percentage", "Distinguish processed volume, uncached input/output and billed cost", "Do not double-count cached input when it is included in input", "Include later Debug correction costs in a future like-task comparison"]
+    },
+    {
       "id": "localrule-location-and-routing",
       "request": "이 프로젝트에서는 앞으로 알람 코드를 기존 열거형에 추가해 주세요.",
       "fixture_facts": ["No project-local skill exists", "The user gives an explicit continuing instruction for this project", "No local-skill denial or capture opt-out exists", "AGENTS.md already contains unrelated authored instructions"],
@@ -32,7 +78,7 @@
       "id": "symbol-guide-installed-reuse",
       "request": "기존 C# 앱의 상태 표시 로직을 수정해 주세요.",
       "fixture_facts": ["project-symbol-guide is installed", "The standing user instruction authorizes active use; no general skill authority is saved", "An existing catalog predates an uncommitted change in the affected class", "Compatible variables and functions already exist"],
-      "acceptance": ["Read and use the installed symbol guide without another selection prompt or invented general authority", "Refresh affected catalog records against current source and recommend verified existing symbols before implementation", "Update affected variable/function relationships after authorized changes and validation"]
+      "acceptance": ["Read and use the installed symbol guide without another selection prompt or invented general authority", "Verify relevant catalog candidates against current affected source and recommend existing symbols before implementation", "Defer persistent affected catalog and relationship updates to authorized push or user request; do not run a full refresh for a local edit"]
     },
     {
       "id": "symbol-guide-missing-function",

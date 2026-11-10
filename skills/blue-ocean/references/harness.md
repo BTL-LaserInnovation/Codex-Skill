@@ -1,6 +1,8 @@
 # Blue Ocean execution harness
 
-Read this reference for persistent progress, verification gates, correction loops, or handoff across sessions. The existing roadmap owns planned scope and acceptance criteria; the harness owns observed execution state and evidence references. Link the roadmap instead of copying its narrative. Small one-step work can retain the ordinary task record without initializing a ledger.
+Read when persistent execution/verification is requested or an active harness needs recovery. Apply [token-efficient development](token-efficiency.md) first: multiple edits or user Debug corrections alone do not require a harness or ledger. For an existing harness preserve its contracts, evidence and required operational writes; never fabricate gates to mark deferred verification accepted. The existing roadmap owns planned scope and acceptance criteria; the harness owns observed execution state and evidence references. Link the roadmap instead of copying its narrative.
+
+A request to run a single test/check is not a request for persistent harness setup; run that check directly with the project's existing command.
 
 ## Ownership and boundaries
 

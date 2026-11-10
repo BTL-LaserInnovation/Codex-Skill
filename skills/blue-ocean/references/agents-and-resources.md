@@ -1,5 +1,7 @@
 # Agent models and resource scheduling
 
+Apply [token-efficient development](token-efficiency.md) first: one agent is the routine default. Do not create role-specific agents or duplicate source analysis/QC merely because capacity is available. The parallel scheduling below applies only to useful, authorized independent work.
+
 ## Resource-aware parallel execution
 
 Use available authorized agents/processes for independent work that removes a real bottleneck. Do not create a fixed agent count or parallelize dependent work.

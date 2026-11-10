@@ -1,4 +1,4 @@
 interface:
   display_name: "블루오션"
-  short_description: "기존 코드 재사용과 실제 검증으로 조율하는 C++/C# 프로젝트 개발"
-  default_prompt: "Use $blue-ocean with gpt-6.1-sol for the PM only and gpt-6.1-terra for all other agents, load only the workflows this task needs, and deliver the approved changes with independent QC evidence."
+  short_description: "국소 소스 분석과 사용자 Debug 결과로 진행하는 C++/C# 개발 조율"
+  default_prompt: "Use $blue-ocean with targeted class/include analysis and user Debug feedback; consolidate documentation before an authorized GitHub push or on request, using gpt-6.1-sol for the PM and gpt-6.1-terra for any necessary other agents."
